@@ -1,0 +1,284 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-image: url(images/bg.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+
+
+}
+
+:root {
+    --padding-group: 20px;
+    --egypte-color: rgba(241, 217, 80, 0.9);
+    --gold-color: gold;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 30px;
+    background-image: linear-gradient(to right, rgb(0, 3, 5), var(--egypte-color));
+    position: fixed;
+    width: 100%;
+    z-index: 900;
+
+}
+
+header img {
+    width: 130px;
+}
+
+header ul {
+    display: flex;
+    gap: 50px;
+    padding-top: 10px;
+}
+
+header ul li {
+    list-style-type: none;
+
+}
+
+header ul li a {
+    text-decoration: none;
+    color: aliceblue;
+    font-family: "Peralta", serif;
+    font-style: normal;
+}
+
+header ul li a:hover {
+    color: goldenrod;
+    background-color: var(--gold-color);
+    border-radius: 20%;
+    padding: 8px;
+    box-shadow: 0 0 10px var(--egypte-color);
+    text-shadow: .5px .5px goldenrod;
+}
+
+main {
+    padding: 100px 20px;
+    
+    background-image: linear-gradient(to right,
+            rgba(37, 45, 58, 0.5),
+            rgba(80, 79, 79, 0.452));
+
+    font-family: "Peralta", serif;
+    font-style: normal;
+
+}
+
+@keyframes story{
+    from{
+        opacity: .1;
+        transform: translate(20px)
+    }
+    to{
+        opacity: 1;
+        transform: translate(0)
+    }
+}
+.story {
+    animation: story 2s ease-in forwards;
+    display: flex;
+    align-items: center;
+    padding: var(--padding-group);
+    background-image: linear-gradient(to right , rgba(0, 0, 0, 0.295) , rgba(255, 255, 255, 0.288));
+}
+
+.story img {
+    width: 300px;
+    border-left: 10px solid black;
+    border-bottom: 10px solid black;
+    border-radius: 10px;
+}
+
+h1 {
+
+    font-family: Papyrus, fantasy;
+    font-size: 24px;
+    font-style: normal;
+    font-variant: normal;
+    font-weight: 700;
+
+}
+
+.story p {
+    color: var(--gold-color);
+    letter-spacing: 1px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.gods {
+    padding: 100px var(--padding-group);
+  
+}
+
+.gods h2 {
+    color: aliceblue;
+    background-color: #CE1126;
+}
+
+.gods h3 {
+    color: gold;
+    background-color: white;
+    text-align: center;
+}
+
+.gods .god {
+    color: white;
+    background: rgba(0, 0, 0, 0.9);
+    padding: var(--padding-group);
+    display: flex;
+
+}
+
+.gods .god {
+    margin-bottom: 80px;
+}
+.gods .god p{
+    line-height: 40px;
+    padding: 20px;
+}
+
+.gods .god img {
+    width: 200px;
+    border-radius: 7px;
+    box-shadow: 0 0  10px ;
+}
+
+
+
+.pharaohs{
+    padding: var(--padding-group);
+}
+
+.pharaoh p b{
+    color: rgb(253, 99, 9);
+    font-size: 30px;
+}
+
+.pharaohs .pharaoh p{
+    color: rgb(255, 180, 68);
+    padding: 20px;
+}
+.pharaohs .pharaoh{
+    display: flex;
+    box-shadow: 0 0 10px gold;
+    align-items: center;
+    margin-bottom: 40px;
+    border-radius: 7px;
+    padding: var(--padding-group);
+    background-image: linear-gradient(to right ,  rgba(255, 217, 0, 0.274) ,  #250206ab) ;
+}
+.pharaohs .pharaoh img{
+    border: 5px solid gold;
+    
+}
+
+footer {
+    min-height: 50vh;
+    background-image: linear-gradient(to right, rgb(234, 236, 78), rgb(218, 238, 130));
+    width: 100%;
+    padding: 40px 20px;
+    position: relative;
+    bottom: 0;
+}
+
+footer .contact {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 80px;
+}
+
+.phone,
+.gmail,
+.linkedin,
+.fb,
+.adresse,
+.insta ,
+.github {
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+    color: blue;
+    gap: 8px;
+}
+
+.phone p,
+.gmail p,
+.adresse p {
+    margin: 0;
+    padding: 0;
+    font-size: 18px;
+}
+
+.fb i {
+    color: purple;
+    font-size: 30px;
+}
+
+.linkedin i,
+.insta i 
+.github i{
+    color: purple;
+    font-size: 35px;
+}
+
+.social-media {
+    display: flex;
+    gap: 20px;
+    position: relative;
+}
+
+.linkedin::before,
+.insta::before ,
+.github::before {
+    content: "";
+    position: absolute;
+    background-color: blue;
+    width: 2px;
+    height: 40px;
+}
+.hidden {
+    opacity: 0;
+    transform: translateX(-60px);
+    transition: all 4s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+footer hr {
+    height: 2px;
+    background-color: purple;
+    border: none;
+    margin: 20px 0;
+}
+
+footer p {
+    color: #333;
+    font-size: 12px;
+    line-height: 18px;
+}
+
+footer .copyright {
+    display: flex;
+    justify-content: center;
+    color: #333;
+    font-size: 12px;
+    margin-top: 10px;
+    font-size: 18px;
+}
